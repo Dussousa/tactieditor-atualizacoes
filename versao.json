@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.41.49",
-  "release_page": "https://github.com/Dussousa/tactieditor-atualizacoes/releases/tag/v1.41.49",
-  "installer_url": "https://github.com/Dussousa/tactieditor-atualizacoes/releases/download/v1.41.49/EditorBrailleAcessivel-1.41.49-Setup.exe",
-  "sha256": "f2da62363c388c40672747d771464c8de42b9e67c8a2f8f036990cd3c41f100d"
+  "version": "1.41.50",
+  "release_page": "https://github.com/Dussousa/tactieditor-atualizacoes/releases/tag/v1.41.50",
+  "installer_url": "https://github.com/Dussousa/tactieditor-atualizacoes/releases/download/v1.41.50/EditorBrailleAcessivel-1.41.50-Setup.exe",
+  "sha256": "0daf6143c9aecf9c51da119fc0ed04f9d4d3c5f24476ba4c12e4328f48824d02"
 }
