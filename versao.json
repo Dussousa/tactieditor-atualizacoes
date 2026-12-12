@@ -1,7 +1,10 @@
 {
   "schema": 1,
-  "version": "1.41.75",
-  "release_page": "https://github.com/Dussousa/tactieditor-atualizacoes/releases/tag/v1.41.75",
-  "installer_url": "https://github.com/Dussousa/tactieditor-atualizacoes/releases/download/v1.41.75/EditorBrailleAcessivel-1.41.75-Setup.exe",
-  "sha256": "e18ee2c59cb8670d2cbacf7af9c357449925a3141d6ec782e5d1cc77f20e17fb"
+  "version": "1.41.121",
+  "publicada": "2026-12-12",
+  "novidades": "TactiEditor 1.41.121\n- Redu\u00e7\u00e3o da mem\u00f3ria usada ao anular e repetir altera\u00e7\u00f5es de texto em documentos extensos.\n- Consulta mais r\u00e1pida das c\u00f3pias de recupera\u00e7\u00e3o j\u00e1 verificadas.\n- Melhorias na translinea\u00e7\u00e3o de endere\u00e7os longos e na pr\u00e9-visualiza\u00e7\u00e3o de texto com endere\u00e7os entre par\u00eanteses.\n- Corre\u00e7\u00e3o da sele\u00e7\u00e3o de p\u00e1ginas para impress\u00e3o e da verifica\u00e7\u00e3o de margens em p\u00e1ginas com gr\u00e1ficos.\n- Recupera\u00e7\u00e3o da voz ap\u00f3s uma falha do JAWS e revis\u00e3o da passagem ao NVDA.\n- Nova tentativa de valida\u00e7\u00e3o da licen\u00e7a ap\u00f3s falha de liga\u00e7\u00e3o e verifica\u00e7\u00e3o do an\u00fancio antes de instalar uma atualiza\u00e7\u00e3o.",
+  "release_page": "https://github.com/Dussousa/tactieditor-atualizacoes/releases/tag/v1.41.121",
+  "installer_url": "https://github.com/Dussousa/tactieditor-atualizacoes/releases/download/v1.41.121/EditorBrailleAcessivel-1.41.121-Setup.exe",
+  "sha256": "040810ec8168a346943a9c9bdcd3cc0eef58054b06d38a926a6bcb95510d9efe",
+  "assinatura": "45HjkScRtP5I59eOCqkBkqT2F6O/2W/374VcZZ/QiNy0W0Rr/dA7HVl+D9CrXdShCZCqpzIXtbcnWmSPbE+aDQ=="
 }
